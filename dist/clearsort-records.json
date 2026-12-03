@@ -1,0 +1,265 @@
+{
+  "score": 5,
+  "reports": [
+    {
+      "station": "Hostel area",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "01/12/2026, 9:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Academic block",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "02/12/2026, 10:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Food court",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "03/12/2026, 11:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Library",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "01/12/2026, 12:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Main gate",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "02/12/2026, 13:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Sports complex",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "03/12/2026, 14:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Student centre",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "01/12/2026, 15:15",
+      "status": "Open",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Engineering block",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "02/12/2026, 16:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Cafeteria",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "03/12/2026, 9:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Auditorium",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "01/12/2026, 10:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Residential block",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "02/12/2026, 11:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Campus market",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "03/12/2026, 12:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Hostel area",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "01/12/2026, 13:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Academic block",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "02/12/2026, 14:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Food court",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "03/12/2026, 15:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Library",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "01/12/2026, 16:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Main gate",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "02/12/2026, 9:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Sports complex",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "03/12/2026, 10:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Student centre",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "01/12/2026, 11:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Engineering block",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "02/12/2026, 12:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Cafeteria",
+      "issue": "Bin full",
+      "details": "Collection requested during peak hours.",
+      "date": "03/12/2026, 13:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Auditorium",
+      "issue": "Mixed waste",
+      "details": "Food and packaging found together.",
+      "date": "01/12/2026, 14:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Residential block",
+      "issue": "Missing label",
+      "details": "Replace sorting instructions.",
+      "date": "02/12/2026, 15:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    },
+    {
+      "station": "Campus market",
+      "issue": "Damaged bin",
+      "details": "Inspect lid and container.",
+      "date": "03/12/2026, 16:15",
+      "status": "Resolved",
+      "source": "Synthetic demo"
+    }
+  ],
+  "stations": [
+    {
+      "name": "Hostel area",
+      "wet": 35,
+      "dry": 80
+    },
+    {
+      "name": "Academic block",
+      "wet": 55,
+      "dry": 30
+    },
+    {
+      "name": "Food court",
+      "wet": 100,
+      "dry": 60
+    },
+    {
+      "name": "Library",
+      "wet": 24,
+      "dry": 45
+    },
+    {
+      "name": "Main gate",
+      "wet": 65,
+      "dry": 92
+    },
+    {
+      "name": "Sports complex",
+      "wet": 42,
+      "dry": 28
+    },
+    {
+      "name": "Student centre",
+      "wet": 78,
+      "dry": 56
+    },
+    {
+      "name": "Engineering block",
+      "wet": 48,
+      "dry": 71
+    },
+    {
+      "name": "Cafeteria",
+      "wet": 89,
+      "dry": 62
+    },
+    {
+      "name": "Auditorium",
+      "wet": 20,
+      "dry": 36
+    },
+    {
+      "name": "Residential block",
+      "wet": 57,
+      "dry": 83
+    },
+    {
+      "name": "Campus market",
+      "wet": 72,
+      "dry": 95
+    }
+  ],
+  "notices": [
+    "Demo: Food court collection scheduled for 4 PM.",
+    "Demo: Main gate dry bin nearing capacity.",
+    "Demo: Separate food from packaging before disposal.",
+    "Demo: New sorting labels planned for library."
+  ]
+}
