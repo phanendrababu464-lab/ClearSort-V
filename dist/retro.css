@@ -11,3 +11,15 @@ h1,h2,.logo{font-family:Georgia,'Times New Roman',serif}
 .coast::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#34213d0b 3px 4px);box-shadow:inset 0 0 32px #271d3033}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.primary,.secondary{transition:transform .22s}.primary:hover,.secondary:hover{transform:translateY(-2px)}}
 @media(max-width:720px){.coast{aspect-ratio:1.95}}
+
+/* Let the campus landscape stretch behind the introduction like a film still. */
+#home .hero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;min-height:clamp(460px,57vw,680px);margin-block:20px 32px;padding:clamp(24px,5vw,76px);border:0;border-radius:18px;background:#343042}
+#home .coast{position:absolute;inset:0;z-index:-1;aspect-ratio:auto;border-radius:inherit;box-shadow:none}
+#home .coast::after{background:linear-gradient(90deg,rgba(28,24,38,.88),rgba(39,29,42,.53) 47%,transparent 79%),linear-gradient(0deg,#251f3455,transparent 55%)}
+.hero-copy{max-width:580px;color:#fff6e5}
+.hero .hero-desc,.hero .hero-caption,.hero .hero-caption small,.hero .eyebrow{color:#f6e9d7}
+.hero h1 em{color:#ffc294}
+.hero .secondary,.hero .eyebrow{background:#302938e6;color:#fff3e2;border-color:#af9184}
+.hero .primary{background:#ffd5ad;color:#38242b}
+body{background-image:linear-gradient(155deg,transparent 45%,rgba(162,100,133,.08),rgba(219,146,101,.12));background-attachment:fixed}
+@media(max-width:720px){#home .hero{min-height:600px;padding:24px 18px}.hero .hero-desc{font-size:16px}#home .coast::after{background:linear-gradient(0deg,#201c2bf5 4%,#251d32db 40%,#2d223c30 82%)}}
